@@ -2,8 +2,28 @@ apiVersion: v1
 entries:
   rustfs-operator:
   - apiVersion: v2
+    appVersion: 0.0.9
+    created: "2026-11-21T07:40:50.078718225Z"
+    description: Kubernetes operator for managing RustFS storage clusters
+    digest: 760ece7990b58591d797e0ff7eb696396d20ebdff512c71eab6e9fd591147fd6
+    home: https://rustfs.com
+    keywords:
+    - storage
+    - object-storage
+    - distributed-storage
+    - operator
+    maintainers:
+    - name: RustFS Team
+    name: rustfs-operator
+    sources:
+    - https://github.com/rustfs/operator
+    type: application
+    urls:
+    - https://operator.rustfs.com/rustfs-operator-0.0.9.tgz
+    version: 0.0.9
+  - apiVersion: v2
     appVersion: 0.0.8
-    created: "2026-10-13T03:57:06.956627244Z"
+    created: "2026-11-21T07:40:50.074786444Z"
     description: Kubernetes operator for managing RustFS storage clusters
     digest: e34b19ee45ab15bd93de9e2cf4346f4ef6d88b63c8e8a6d0602e9e372aadb5aa
     home: https://rustfs.com
@@ -23,7 +43,7 @@ entries:
     version: 0.0.8
   - apiVersion: v2
     appVersion: 0.1.0
-    created: "2026-10-13T03:57:06.946883889Z"
+    created: "2026-11-21T07:40:50.070786347Z"
     description: Kubernetes operator for managing RustFS storage clusters
     digest: beb22e9cda0b2beff44c4dca57afba41f1d75034fbaa9f6a0eb47fb67947d922
     home: https://rustfs.com
@@ -43,7 +63,7 @@ entries:
     version: 0.0.5
   - apiVersion: v2
     appVersion: 1.0.0-beta.8
-    created: "2026-10-13T03:57:06.94276192Z"
+    created: "2026-11-21T07:40:50.06896619Z"
     description: Kubernetes operator for managing RustFS storage clusters
     digest: 3633e0e5883b29019e6c6dd7126ca1ab2938162c9fef905b9e32d8811be8780b
     home: https://rustfs.com
@@ -63,7 +83,23 @@ entries:
     version: 0.0.4
   rustfs-tenant:
   - apiVersion: v2
-    created: "2026-10-13T03:57:06.957490337Z"
+    created: "2026-11-21T07:40:50.07954353Z"
+    description: A RustFS Tenant with optional S3 and Console ingress resources
+    digest: b5fb12f07bf59f41fae72162805b1bd5e195f24ea8741fc8f290d7c444d310a8
+    home: https://rustfs.com
+    keywords:
+    - storage
+    - s3
+    - rustfs
+    name: rustfs-tenant
+    sources:
+    - https://github.com/rustfs/operator
+    type: application
+    urls:
+    - https://operator.rustfs.com/rustfs-tenant-0.0.9.tgz
+    version: 0.0.9
+  - apiVersion: v2
+    created: "2026-11-21T07:40:50.079153314Z"
     description: A RustFS Tenant with optional S3 and Console ingress resources
     digest: bf0f05def264060081f2fc84e93b676b18dd43a40a96d421d374c1ba58428278
     home: https://rustfs.com
@@ -78,4 +114,4 @@ entries:
     urls:
     - https://operator.rustfs.com/rustfs-tenant-0.0.8.tgz
     version: 0.0.8
-generated: "2026-10-13T03:57:06.935845902Z"
+generated: "2026-11-21T07:40:50.067051789Z"
