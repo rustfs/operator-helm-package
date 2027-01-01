@@ -3,10 +3,14 @@
   "private": true,
   "type": "module",
   "scripts": {
+    "test": "node --test",
     "build": "esbuild worker/worker.js --bundle --outfile=dist/worker.js --format=esm --target=es2022 --minify --conditions=worker"
   },
   "devDependencies": {
     "esbuild": "^0.25.0",
     "marked": "^15.0.0"
+  },
+  "dependencies": {
+    "js-yaml": "^4.3.3"
   }
 }
